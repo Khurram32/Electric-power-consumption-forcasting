@@ -10,7 +10,7 @@ from sklearn.model_selection import train_test_split
 import os
 
 # Path
-file_path = r'C:\vscode\python-workspace\power_data.csv'
+file_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'power_data.csv')
 
 # Load or create sample data
 if not os.path.exists(file_path):
